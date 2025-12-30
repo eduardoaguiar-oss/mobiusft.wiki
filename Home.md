@@ -24,7 +24,7 @@ The project is hosted on GitHub: [eduardoaguiar-oss/mobiusft](https://github.com
 - [[Supported-Applications | Supported Applications]]
 - [[Extension-Development | Developing Extensions]]
 - [[Case-Profiles]]
-- [[Changelog]]
+- [Changelog](https://github.com/eduardoaguiar-oss/mobiusft/blob/main/ChangeLog)
 - [[FAQ]]
 - [[Contributing]]
 
