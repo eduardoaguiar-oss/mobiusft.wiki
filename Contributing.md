@@ -1,5 +1,3 @@
-# Contributing
-
 Mobius Forensic Toolkit is an open-source project, and community contributions are essential to its continued development and improvement. There are several ways you can support the project—whether through code, documentation, testing, or financial help.
 
 Thank you for considering contributing!
