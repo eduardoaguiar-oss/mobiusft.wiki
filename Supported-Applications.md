@@ -8,10 +8,10 @@ Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular ap
   Supports Google Chrome, Microsoft Edge, Brave, Opera, Vivaldi, and other Chromium derivatives.  
   - Decrypts and parses: Cookies, Login Data (passwords), History, Bookmarks, Web Data (autofill, credit cards), Preferences, Local State, Extension Cookies, Safe Browsing Cookies.  
   - Extensive schema version support (e.g., Web Data v52–143, History up to v70+, Cookies v6/17).  
-  - Automatic decryption of DPAPI-protected data (v10/v20 blobs) including cookies, passwords, credit cards, and autofill.
+  - Automatic decryption of DPAPI-protected data and v10/v20 blobs including cookies, passwords, credit cards, and autofill.
 
 - **Gecko-based Browsers** (`app-gecko` or integrated support)  
-  Supports Mozilla Firefox and derivatives.  
+  Supports Mozilla Firefox, GeckoFX and derivatives.  
   - Parses places.sqlite (history, bookmarks), cookies.sqlite, logins.json (encrypted passwords), formhistory.sqlite, and other profile artifacts.
 
 - **Internet Explorer**  
@@ -21,7 +21,7 @@ Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular ap
 
 - **Skype** (`app-skype`)  
   Native support for classic desktop versions 4 to 14.  
-  - Parses all SQLite formats: `main.db` (v4–7), `main.db`/`skype.db` (v8–14), encrypted `s4l-*.db`.  
+  - Parses all SQLite formats: `main.db` (v4–7), `main.db`/`skype.db` (v8–14), and `s4l-*.db`.  
   - Extracts: Contacts, calls, chat messages, file transfers, voicemails, remote party IP addresses, and rich metadata.
 
 ## P2P File Sharing
