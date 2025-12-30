@@ -1,3 +1,5 @@
+# Mobius Forensic Toolkit Wiki
+
 Welcome to the official wiki for **Mobius Forensic Toolkit**, an open-source digital forensics framework designed for case management, evidence processing, and extensible artifact analysis.
 
 ## Overview
