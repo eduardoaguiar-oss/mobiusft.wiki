@@ -20,12 +20,10 @@ The project is hosted on GitHub: [eduardoaguiar-oss/mobiusft](https://github.com
 - [[Getting-Started | Getting Started]]
 - [[Installation]]
 - [[User-Guide | User Guide]]
-- [[Case-Management]]
 - [[Supported-Applications | Supported Applications]]
 - [[Extension-Development | Developing Extensions]]
 - [[Case-Profiles]]
 - [Changelog](https://github.com/eduardoaguiar-oss/mobiusft/blob/main/ChangeLog)
-- [[FAQ]]
 - [[Contributing]]
 
 ## Key Features
