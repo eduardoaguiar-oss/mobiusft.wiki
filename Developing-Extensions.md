@@ -6,6 +6,8 @@ While the project has evolved (e.g., modern extensions now use `vfs_processor_im
 
 ## Project Structure Overview
 
+<img width="680" height="301" alt="project_layers" src="https://github.com/user-attachments/assets/bf2d223c-2d91-4f55-8476-0e550b92ac6a" />
+
 Key directories relevant to extension development:
 
 - `src/extensions/` – C++ and Python extensions (including modern native parsers)
@@ -21,6 +23,7 @@ Modern extensions are native C++ and typically include:
 - A `vfs_processor_impl` class for integration with **case profiles** (controls scan scope: all folders vs. user folders only)
 
 **Examples**:
+
 - `app-skype` – Full Skype v4–14 parsing
 - `app-chromium` – Comprehensive Chromium browser support
 - `app-emule`, `app-utorrent`, `app-ares`, `app-shareaza` – P2P clients
