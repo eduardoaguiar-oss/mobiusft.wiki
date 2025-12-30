@@ -27,7 +27,7 @@ Thank you for considering contributing!
   4. Test your changes thoroughly.
   5. Submit a pull request with a clear description.
 
-  See the [[Extension-Development]] page for guidance on creating new extensions.
+  See the [[Developing-Extensions]] page for guidance on creating new extensions.
 
 ## 2. Documentation & Wiki
 
