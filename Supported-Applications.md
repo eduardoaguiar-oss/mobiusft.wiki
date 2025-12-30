@@ -1,5 +1,3 @@
-# Supported Applications
-
 Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular applications through dedicated native C++ extensions. These extensions extract rich forensic artifacts such as user accounts, history, messages, shared/received files, and metadata. Most modern extensions integrate with **case profiles** via `vfs_processor_impl` for customizable processing scope.
 
 ## Browsers
