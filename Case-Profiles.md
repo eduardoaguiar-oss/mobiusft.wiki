@@ -41,4 +41,4 @@ You can easily create your own profiles:
 
 Custom profiles placed in the `data/profiles/` directory will automatically appear in the profile selection dropdown.
 
-For more advanced customization or new parsers, see [[Extension-Development]].
+For more advanced customization or new parsers, see [[Developing-Extensions]].
