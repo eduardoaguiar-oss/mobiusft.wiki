@@ -14,81 +14,15 @@ Profiles are stored as simple INI-style files in the `data/profiles/` directory 
 ## User Folders Case Profiles
 
 - **General**: General-purpose profile for everyday investigations.
+- **CSAM**: Child Sexual Abuse Material investigations (standard depth).
 - **User Files**: Standard user activity focus (browsers and communication).
 - **User Files (Full Analysis)**: Comprehensive user activity analysis including P2P clients.
-- **CSAM**: Child Sexual Abuse Material investigations (standard depth).
 
-## Built-in Case Profiles
+## All Folders Case Profiles
 
-### General
-**File**: `general.profile`  
-**Description**: General-purpose profile for everyday investigations.
-- **Scope**: User folders only  
-- **Enabled Parsers**:  
-  - `app-chromium` (Chromium-based browsers)  
-  - `app-skype` (Skype v4–14)
-
-### User Files
-**File**: `user-files.profile`  
-**Description**: Standard user activity focus (browsers and communication).
-- **Scope**: User folders only  
-- **Enabled Parsers**:  
-  - `app-chromium`  
-  - `app-skype`
-
-### User Files (Full Analysis)
-**File**: `user-files-full.profile`  
-**Description**: Comprehensive user activity analysis including P2P clients.  
-- **Scope**: User folders only  
-- **Enabled Parsers**:  
-  - `app-ares` (Ares Galaxy)  
-  - `app-chromium`  
-  - `app-dcpp` (DC++)  
-  - `app-emule` / aMule  
-  - `app-emuletorrent`  
-  - `app-shareaza`  
-  - `app-skype`  
-  - `app-utorrent` (including µTorrent Web)
-
-### Peer-to-peer (P2P)
-**File**: `p2p.profile`  
-**Description**: Focused on peer-to-peer file-sharing activity.  
-- **Scope**: All folders  
-- **Enabled Parsers**:  
-  - `app-ares`  
-  - `app-chromium`  
-  - `app-dcpp`  
-  - `app-emule` / aMule  
-  - `app-emuletorrent`  
-  - `app-skype`  
-  - `app-shareaza`  
-  - `app-utorrent`
-
-### Deep Forensics
-**File**: `deep.profile`  
-**Description**: Thorough forensic examination of all supported application types.  
-- **Scope**: All folders  
-- **Enabled Parsers**:  
-  - `app-ares`  
-  - `app-chromium`  
-  - `app-dcpp`  
-  - `app-emule` / aMule  
-  - `app-emuletorrent`  
-  - `app-skype`  
-  - `app-shareaza`  
-  - `app-utorrent`
-
-### CSAM
-**File**: `csam.profile`  
-**Description**: Child Sexual Abuse Material investigations (standard depth).  
-- **Scope**: User folders only  
-- **Enabled Parsers**: All P2P and browser extensions (same list as User Files (Full Analysis))
-
-### CSAM (Deep Analysis)
-**File**: `csam-deep.profile`  
-**Description**: Child Sexual Abuse Material investigations (maximum depth).  
-- **Scope**: All folders  
-- **Enabled Parsers**: All P2P and browser extensions (same list as Deep Forensics)
+- **Peer-to-peer (P2P)**: Focused on peer-to-peer file-sharing activity.
+- **Deep Forensics**: Thorough forensic examination of all supported application types.
+- **CSAM (Deep Analysis)**: Child Sexual Abuse Material investigations (maximum depth).
 
 ## Choosing a Profile
 
