@@ -11,11 +11,18 @@
 
 Profiles are stored as simple INI-style files in the `data/profiles/` directory of the installation. When processing evidence, you select the desired profile from a dropdown in the processing dialog.
 
+## User Folders Case Profiles
+
+- **General**: General-purpose profile for everyday investigations.
+- **User Files**: Standard user activity focus (browsers and communication).
+- **User Files (Full Analysis)**: Comprehensive user activity analysis including P2P clients.
+- **CSAM**: Child Sexual Abuse Material investigations (standard depth).
+
 ## Built-in Case Profiles
 
 ### General
 **File**: `general.profile`  
-**Description**: General-purpose profile for everyday investigations.  
+**Description**: General-purpose profile for everyday investigations.
 - **Scope**: User folders only  
 - **Enabled Parsers**:  
   - `app-chromium` (Chromium-based browsers)  
@@ -23,7 +30,7 @@ Profiles are stored as simple INI-style files in the `data/profiles/` directory 
 
 ### User Files
 **File**: `user-files.profile`  
-**Description**: Standard user activity focus (browsers and communication).  
+**Description**: Standard user activity focus (browsers and communication).
 - **Scope**: User folders only  
 - **Enabled Parsers**:  
   - `app-chromium`  
