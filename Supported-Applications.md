@@ -8,7 +8,7 @@ Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular ap
   - Extensive schema version support (e.g., Web Data v52–143, History up to v70+, Cookies v6/17).  
   - Automatic decryption of DPAPI-protected data and v10/v20 blobs including cookies, passwords, credit cards, and autofill.
 
-- **Gecko-based Browsers** (`app-gecko` or integrated support)  
+- **Gecko-based Browsers** (`app-gecko`)
   Supports Mozilla Firefox, GeckoFX and derivatives.  
   - Parses places.sqlite (history, bookmarks), cookies.sqlite, logins.json (encrypted passwords), formhistory.sqlite, and other profile artifacts.
 
