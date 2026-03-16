@@ -53,6 +53,9 @@ Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular ap
 - **iTubeGo** (`app-itubego`)  
   Extracts URL history, download history, and related artifacts.
 
+- **MS Sticky Notes** (`app-sticky-notes`)
+  Extracts user notes.
+
 ## Additional Extensions
 
 - **Bitlocker Volumes** (`vfs.block.bitlocker`)  
