@@ -64,6 +64,9 @@ Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular ap
 - **Bitlocker Viewer** (`vfs-block-view-bitlocker`)  
   Dedicated viewer for Bitlocker volume protectors.
 
+- **APFS native support** (`vfs-block-apfs`)
+  Automatically detects APFS containers and volumes.
+
 Mobius Forensic Toolkit continues to expand its application coverage, with particular emphasis on browser, communication, and P2P forensics. Many extensions leverage the modern `vfs_processor_impl` architecture for efficient, profile-aware processing.
 
 For the most up-to-date details, refer to the latest release notes on [GitHub](https://github.com/eduardoaguiar-oss/mobiusft/releases).
