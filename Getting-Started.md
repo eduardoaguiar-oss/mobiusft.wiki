@@ -50,14 +50,37 @@ Each item can have one or more datasources (VFS objects, image files, physical d
 
 ## 5. Processing Evidence
 
-Modern versions use **case profiles** to control processing scope and enabled parsers.
+Modern versions of Mobius Forensic Toolkit employ **case profiles** to manage processing scope and selectively enable parsers based on investigative requirements. This allows examiners to balance depth of analysis against processing time and resource consumption.
 
-1. Select one or more items.
-2. Click **Process** (or right-click → Process).
-3. Choose a **Case Profile** (e.g., "Default" for full scan, "User Folders Only" for targeted processing).
-4. Start processing and monitor progress in the **Processing Status** table.
+### Steps to Process Evidence
 
-Supported applications are automatically parsed (see [[Supported-Applications]] for details).
+1. **Select target items** — Choose one or more items from the evidence tree.
+2. **Open the Evidence Processing View** — Click the **Evidence Processing View** button on the main toolbar to access the processing interface.
+3. **Select a Case Profile** — Choose a profile that matches your investigative goals. For example:
+   - **Deep Forensics** — Enables all available parsers for exhaustive analysis. Ideal for in-depth investigations requiring maximum artifact recovery.
+   - **User Files** — Focuses on user-generated content and commonly accessed file types. Suitable for targeted examinations where time is limited.
+4. **Start Processing** — Click on the **Execute** button to initiate the job and monitor real-time progress in the **Processing Status** table, which displays current task, elapsed time, and items completed.
+
+### Multithreading and Concurrent Processing
+
+You can initiate processing for multiple items simultaneously. Each processing job runs on its **own dedicated thread**, enabling efficient utilization of multi-core systems and significantly reducing overall processing time for large cases.
+
+### Automatic Parser Selection
+
+Supported applications are automatically detected and parsed based on the selected case profile. The system intelligently applies the appropriate parsers for:
+
+- Web browsers (Chrome, Firefox, Edge, Safari, etc.)
+- Email clients (Outlook, Thunderbird, etc.)
+- Instant messaging applications (WhatsApp, Telegram, Signal, etc.)
+- Peer-to-peer applications (eMule, Ares, etc.)
+- And many more
+
+For a complete list of supported applications and their parsers, see [[Supported-Applications]].
+
+### Best Practices
+
+- **Consider processing time** — Deep Forensics profiles significantly increase processing time. Use targeted profiles when specific artifacts are already identified.
+- **Resource allocation** — Be mindful of system resources when processing multiple large items concurrently, as memory and CPU usage can spike significantly.
 
 ## 6. Browsing Evidence
 
