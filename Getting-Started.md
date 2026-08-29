@@ -93,6 +93,37 @@ Use the **Evidence Viewer** to explore processed artifacts.
 
 Additional specialised viewers (e.g., Registry Hive viewer, Datasource hex view) are available via toolbar icons.
 
+## 7. Generating Reports
+
+The **Report Generator** provides a flexible and powerful mechanism for producing comprehensive reports in both media (HTML/JS) and document formats. These reports are designed to present extracted artifacts, metadata, and contextual information in a clear, visually accessible manner, suitable for case documentation, peer review, and legal presentation.
+
+Reports are built using **templates** provided by separate extensions, ensuring modularity and extensibility. Each template defines the structure, layout, and visual style of the generated output, allowing investigators to tailor reports to specific case requirements or organizational standards.
+
+### Steps to Generate a Report
+
+1. **Select source items** — Choose one or more items from the evidence tree to serve as the content sources for the report. The generated report will include artifacts and metadata extracted from these selected items.
+   
+2. **Choose a report template** — Select an appropriate template from the available options. Templates are organized into two main categories:
+   - **Media Reports** — Visually rich reports in HTML/JS format, suitable for interactive viewing, presentations, and sharing with non-technical stakeholders. These reports often include charts, expandable sections, and dynamic navigation.
+   - **Document Reports** — Traditional document-style reports (PDF, DOCX, or other formats), ideal for formal case documentation, court submissions, and archival purposes.
+
+3. **Specify the output folder** — Define the destination directory where the report will be generated. Ensure sufficient disk space is available, as reports containing large volumes of artifacts or embedded media can be sizeable.
+
+4. **Execute report generation** — Click the **Execute** button to begin the process. The system will gather the selected artifacts, apply the chosen template, and generate the report in the specified output folder.
+
+### Report Output Example
+
+Below is a sample screenshot of a media report generated using the **Mobius Forensic Toolkit**:
+
+![Screenshot of a generated report using Mobius Forensic Toolkit](https://github.com/user-attachments/assets/196f3757-f750-48c4-8111-52c4b4b6a167)
+
+### Best Practices for Report Generation
+
+- **Select appropriate sources** — Be deliberate when choosing source items. Including too many items may produce unwieldy reports, while overly narrow selection may miss relevant context.
+- **Choose the right template for the audience** — Use media reports for briefings and collaborative reviews; use document reports for formal records and legal submissions.
+- **Verify output before distribution** — Always review the generated report to confirm that artifacts are correctly displayed and metadata is complete.
+- **Consider report size** — For large cases, consider generating multiple focused reports (e.g., per category of evidence) rather than a single monolithic file.
+
 ## Next Steps
 
 - Learn about customising processing with [[Case-Profiles]].
