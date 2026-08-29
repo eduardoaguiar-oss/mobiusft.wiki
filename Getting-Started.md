@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide provides a practical introduction to using Mobius Forensic Toolkit. While the toolkit has evolved significantly since earlier versions (e.g., with modern case profiles, vfs_processor_impl architecture, and enhanced extensions), the core workflow remains focused on case creation, evidence addition, processing, and viewing results.
 
 For the latest installation instructions and downloads, see the [[Installation]] page or visit [GitHub Releases](https://github.com/eduardoaguiar-oss/mobiusft/releases).
