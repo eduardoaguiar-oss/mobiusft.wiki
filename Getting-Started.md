@@ -77,11 +77,6 @@ Supported applications are automatically detected and parsed based on the select
 
 For a complete list of supported applications and their parsers, see [[Supported-Applications]].
 
-### Best Practices
-
-- **Consider processing time** — Deep Forensics profiles significantly increase processing time. Use targeted profiles when specific artifacts are already identified.
-- **Resource allocation** — Be mindful of system resources when processing multiple large items concurrently, as memory and CPU usage can spike significantly.
-
 ## 6. Browsing Evidence
 
 Use the **Evidence Viewer** to explore processed artifacts.
@@ -116,13 +111,6 @@ Reports are built using **templates** provided by separate extensions, ensuring 
 Below is a sample screenshot of a media report generated using the **Mobius Forensic Toolkit**:
 
 ![Screenshot of a generated report using Mobius Forensic Toolkit](https://github.com/user-attachments/assets/196f3757-f750-48c4-8111-52c4b4b6a167)
-
-### Best Practices for Report Generation
-
-- **Select appropriate sources** — Be deliberate when choosing source items. Including too many items may produce unwieldy reports, while overly narrow selection may miss relevant context.
-- **Choose the right template for the audience** — Use media reports for briefings and collaborative reviews; use document reports for formal records and legal submissions.
-- **Verify output before distribution** — Always review the generated report to confirm that artifacts are correctly displayed and metadata is complete.
-- **Consider report size** — For large cases, consider generating multiple focused reports (e.g., per category of evidence) rather than a single monolithic file.
 
 ## Next Steps
 
