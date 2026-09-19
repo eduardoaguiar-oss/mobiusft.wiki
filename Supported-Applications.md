@@ -3,17 +3,20 @@ Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular ap
 ## Browsers
 
 - **Chromium-based Browsers** (`app-chromium`)  
-  Supports Google Chrome, Microsoft Edge, Brave, Opera, Vivaldi, and other Chromium derivatives.  
+  - Supports Google Chrome, Microsoft Edge, Brave, Opera, Vivaldi, and other Chromium derivatives.  
   - Decrypts and parses: Cookies, Login Data (passwords), History, Bookmarks, Web Data (autofill, credit cards), Preferences, Local State, Extension Cookies, Safe Browsing Cookies.  
   - Extensive schema version support (e.g., Web Data v52–143, History up to v70+, Cookies v6/17).  
   - Automatic decryption of DPAPI-protected data and v10/v20 blobs including cookies, passwords, credit cards, and autofill.
 
 - **Gecko-based Browsers** (`app-gecko`)
-  Supports Mozilla Firefox, GeckoFX and derivatives.  
+  - Supports Mozilla Firefox, GeckoFX and derivatives.  
   - Parses places.sqlite (history, bookmarks), cookies.sqlite, logins.json (encrypted passwords), formhistory.sqlite, and other profile artifacts.
 
-- **Internet Explorer**  
-  Parses legacy IE artifacts including index.dat files, cached web content, cookies, and history.
+- **Internet Explorer** (`app-internet-explorer`)
+  - Parses legacy IE artifacts (v4-9) including index.dat files, cached web content, cookies, and history.
+
+- **Safari** (`app-safari`)
+  - Parses History.db and Downloads.plist files, retrieving App Profiles, Received Files, and Visited URLs.
 
 ## Communication
 
@@ -36,6 +39,9 @@ Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular ap
   Parses AC_SearchStrings.dat, known.met, .part.met, preferences.dat, statistics.ini.  
   - Extracts: Autofill data, local/shared files, received/sent files, search strings, user accounts, remote party shared files.
 
+- **eMule Torrent** (`app-emuletorrent`)  
+  Parses eMule torrent control files and associated evidence.
+
 - **µTorrent / BitTorrent** (`app-utorrent`)  
   Includes support for µTorrent Web.  
   Parses settings.dat, resume.dat, dht.dat.  
@@ -44,9 +50,6 @@ Mobius Forensic Toolkit provides in-depth parsing for a wide range of popular ap
 - **Shareaza** (`app-shareaza`)  
   Parses Profile.xml, Library.dat, Searches.dat, Shareaza.db3, *.sd files.  
   - Extracts: Autofill data, local/received/sent files, searched texts, shared files, user accounts, remote party shared files.
-
-- **eMule Torrent** (`app-emuletorrent`)  
-  Parses eMule torrent control files and associated evidence.
 
 ## Other Applications
 
